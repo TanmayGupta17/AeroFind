@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fly Fairly Airport Search</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="search-panel">
+        <div>
+          <p class="eyebrow">Fly Fairly</p>
+          <h1>Airport search</h1>
+        </div>
+        <label class="search-box">
+          <span>Search</span>
+          <input id="search" autocomplete="off" autofocus value="London" />
+        </label>
+        <div id="chips" class="chips"></div>
+      </section>
+      <section class="results-panel">
+        <div class="results-header">
+          <h2>Results</h2>
+          <span id="count"></span>
+        </div>
+        <div id="results" class="results"></div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

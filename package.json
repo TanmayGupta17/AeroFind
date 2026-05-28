@@ -1,0 +1,16 @@
+{
+  "name": "fly-fairly-airport-search",
+  "version": "1.0.0",
+  "description": "Airport search prototype for the Fly Fairly backend supply architect assessment.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test",
+    "eval": "node src/eval.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
